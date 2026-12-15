@@ -1,5 +1,7 @@
 # Server Monitor 2.0
 
+[Server Monitor website and quick start](https://caripson.github.io/server-monitor/)
+
 ![Server Monitor Dashboard](2e5614e3-424a-498a-b720-3fae19a109b3.png)
 
 ---

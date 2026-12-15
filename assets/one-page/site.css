@@ -774,6 +774,8 @@ code {
 
 .community .button-outline { border-color: #a27a66; }
 .site-footer { padding-block: 12px; }
+.footer-inner { flex-wrap: wrap; }
+.site-footer small { color: var(--muted); font-size: 14px; }
 .site-footer .brand-mark { width: 27px; height: 27px; }
 
 @media (max-width: 990px) {
